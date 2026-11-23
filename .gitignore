@@ -61,7 +61,4 @@ lib/firebase_options.dart
 **/GoogleService-Info.plist
 **/firebase_options.dart
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
